@@ -2,7 +2,7 @@
 
 An intelligent waste classification system using **Computer Vision (YOLOv8)** and **IoT (ESP32-CAM)**. It detects objects, classifies them (Organic/Non-Organic), and controls a sorting bin in real-time.
 
-> Project skripsi/TA-grade: custom-trained YOLOv8, end-to-end pipeline (deteksi -> servo control -> CSV logging).
+> Custom-trained YOLOv8 with a full end-to-end pipeline (detection -> servo control -> CSV logging).
 
 ## Tech Stack
 
