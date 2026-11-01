@@ -2,10 +2,19 @@ __pycache__/
 *.pyc
 .venv/
 .venv*/
+
+## Training and inference output
 runs/
 logs/
-.DS_Store
+*.cache
+data/
+
+## Datasets and weights are not committed; see README "Repository Contents"
+DATASET/
+models/
+backup/
 *.pt
-!models/*.pt
-!yolov8n.pt
-!yolov8n-cls.pt
+
+## OS noise
+.DS_Store
+Thumbs.db

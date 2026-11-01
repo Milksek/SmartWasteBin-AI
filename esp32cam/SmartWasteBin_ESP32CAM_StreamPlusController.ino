@@ -20,8 +20,8 @@
 #include <Wire.h>
 
 // ================= KONFIGURASI WIFI =================
-const char *ssid = "AIS";            // GANTI DI SINI JIKA PERLU
-const char *password = "qwerty1234"; // GANTI DI SINI JIKA PERLU
+const char *ssid = "YOUR_WIFI_SSID";            // GANTI DI SINI JIKA PERLU
+const char *password = "YOUR_WIFI_PASSWORD"; // GANTI DI SINI JIKA PERLU
 
 // ================= PIN DEFINITIONS =================
 #define SERVO_PIN 12
